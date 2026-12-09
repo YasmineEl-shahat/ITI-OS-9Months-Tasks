@@ -13,6 +13,6 @@
   "dependencies": {
     "dotenv": "^16.0.3",
     "express": "^4.18.2",
-    "soap": "^1.0.0"
+    "soap": "^1.14.2"
   }
 }
